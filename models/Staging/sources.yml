@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    database: mini_db
+    schema: mini_schema
+
+    tables:
+    - name: orders
+    - name: customers
